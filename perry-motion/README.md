@@ -26,7 +26,7 @@ Format : 1080×1920, 30 i/s, ~70 s.
 
 ## Voix off
 
-Les clips `public/vo/s1.wav` … `s8.wav` (Google TTS, voix `fr-FR-Chirp3-HD-Charon`) sont lus par le
+Les clips `public/vo/s1.wav` … `s8.wav` (Gemini TTS via MyTTS, voix `Charon`, consigne « narrateur de documentaire historique, voix posée et chaleureuse ») sont lus par le
 composant si `withVoice` est vrai (par défaut). Si tu changes un texte, régénère le clip et mets sa
 durée dans `SCRIPT[].voice`.
 

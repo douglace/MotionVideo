@@ -13,45 +13,45 @@ export type SceneId = 's1' | 's2' | 's3' | 's4' | 's5' | 's6' | 's7' | 's8';
 export const SCRIPT: {id: SceneId; voice: number; captions: string}[] = [
 	{
 		id: 's1',
-		voice: 5.5,
+		voice: 6.0,
 		captions: '*8 juillet 1853.* | Vous remontez / vos filets, / dans la *baie d\'Edo.*',
 	},
 	{
 		id: 's2',
-		voice: 5.5,
+		voice: 7.01,
 		captions: 'Au large, / *quatre navires noirs* / avancent / contre le vent. | Ils crachent / une fumée noire.',
 	},
 	{
 		id: 's3',
-		voice: 9.2,
+		voice: 10.26,
 		captions:
 			'Vous n\'avez / jamais vu ça. | Depuis plus / de *deux siècles,* / les shoguns *Tokugawa* / gardent le pays / presque fermé. / Seuls les *Hollandais* / et les *Chinois* / peuvent y commercer.',
 	},
 	{
 		id: 's4',
-		voice: 11.0,
+		voice: 12.68,
 		captions:
 			'À leur bord, / le commodore américain / *Matthew Perry.* / Il apporte une lettre / du président / *Millard Fillmore.* / L\'Amérique veut des ports / pour ravitailler / ses navires. | Et du *commerce.*',
 	},
 	{
 		id: 's5',
-		voice: 5.5,
+		voice: 5.35,
 		captions: 'Il repart. | Et il revient / l\'année suivante, / avec *plus de navires.*',
 	},
 	{
 		id: 's6',
-		voice: 10.8,
+		voice: 13.74,
 		captions:
 			'*31 mars 1854 :* / traité de *Kanagawa.* / *Shimoda* et *Hakodate* / s\'ouvrent / aux navires américains. / En *1858,* / les traités / de commerce suivent.',
 	},
 	{
 		id: 's7',
-		voice: 6.4,
+		voice: 7.56,
 		captions: 'Au Japon, / la colère gronde / contre le shogun. / En *1868,* / le shogunat *tombe.*',
 	},
 	{
 		id: 's8',
-		voice: 10.5,
+		voice: 12.8,
 		captions:
 			'Ce jour-là, / dans votre barque, / vous avez vu passer / *la fin d\'un monde.* | Une ouverture imposée / par l\'étranger / peut-elle devenir / l\'occasion / de *reprendre son destin* / en main ?',
 	},

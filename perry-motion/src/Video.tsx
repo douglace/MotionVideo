@@ -8,7 +8,7 @@ import {chunkCaptions, SCRIPT, TIMINGS, TOTAL_FRAMES} from './timeline';
 export type VideoProps = {withVoice: boolean};
 
 // Scènes où un impact sonore souligne l'arrivée d'une carte / d'un chiffre.
-const HITS: Record<string, number> = {s1: 2, s2: 6, s5: 60, s6: 4, s7: 112};
+const HITS: Record<string, number> = {s1: 2, s2: 8, s5: 58, s6: 5, s7: 120};
 
 export const PerryMotion: React.FC<VideoProps> = ({withVoice}) => (
 	<AbsoluteFill style={{background: '#17161A'}}>
